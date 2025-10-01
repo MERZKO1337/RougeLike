@@ -1,0 +1,14 @@
+C:\Users\MERZKO\Dekstop\Roguelike\bin\Debug\net8.0\Roguelike.exe
+C:\Users\MERZKO\Dekstop\Roguelike\bin\Debug\net8.0\Roguelike.deps.json
+C:\Users\MERZKO\Dekstop\Roguelike\bin\Debug\net8.0\Roguelike.runtimeconfig.json
+C:\Users\MERZKO\Dekstop\Roguelike\bin\Debug\net8.0\Roguelike.dll
+C:\Users\MERZKO\Dekstop\Roguelike\bin\Debug\net8.0\Roguelike.pdb
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\Roguelike.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\Roguelike.AssemblyInfoInputs.cache
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\Roguelike.AssemblyInfo.cs
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\Roguelike.csproj.CoreCompileInputs.cache
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\Roguelike.dll
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\refint\Roguelike.dll
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\Roguelike.pdb
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\Roguelike.genruntimeconfig.cache
+C:\Users\MERZKO\Dekstop\Roguelike\obj\Debug\net8.0\ref\Roguelike.dll
